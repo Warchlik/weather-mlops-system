@@ -19,6 +19,6 @@ class WeatherInput(BaseModel):
 
 
 class PredictOutput(BaseModel):
-    rain_propability: float = Field(..., description="Rain propability (0-1)")
+    rain_probability: float = Field(..., description="Rain probability (0-1)")
     is_safe_to_go_out: bool
     model_version: str
